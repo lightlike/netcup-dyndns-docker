@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.21
+FROM docker.io/alpine:3.25
 
 RUN apk add --no-cache \
 	ca-certificates \
